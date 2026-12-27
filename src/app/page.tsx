@@ -61,7 +61,7 @@ export default function HomePage() {
           <div className="relative">
             <div className="media relative aspect-[4/5] sm:aspect-[5/6] lg:aspect-[4/5]">
               <Image
-                src="/images/hero-main.jpg"
+                src="/images/hero-editorial.jpg"
                 alt="Luxe Avenue collection styled in Lagos"
                 fill
                 priority
