@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: `%s | ${storeConfig.name}`,
   },
   description:
-    "Shop curated Nigerian fashion, blazers, shirts, gym wear, trousers, skincare, bags and accessories at Luxe Avenue. Same-day Lagos delivery, nationwide shipping, Paystack & Flutterwave payments, and WhatsApp ordering.",
+    "Shop curated Nigerian fashion, blazers, shirts, gym wear, trousers, skincare, bags and accessories at Clarenhub Store. Same-day Lagos delivery, nationwide shipping, Paystack & Flutterwave payments, and WhatsApp ordering.",
   keywords: [
     "Nigerian online store",
     "Lagos fashion boutique",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "skincare Lagos",
     "Naira online shopping",
     "Paystack store",
-    "Luxe Avenue",
+    "Clarenhub Store",
   ],
   openGraph: {
     type: "website",

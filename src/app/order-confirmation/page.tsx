@@ -23,7 +23,7 @@ function ConfirmationContent() {
     );
   }
 
-  const waMessage = `Hello ${"Luxe Avenue"}! I just placed order ${order.id} for ${formatNaira(order.total)}.\nName: ${order.customer.name}\nPayment method: ${order.paymentMethod}\nDelivery: ${order.customer.address}, ${order.customer.city}\nPlease confirm my order and delivery timing.`;
+  const waMessage = `Hello ${"Clarenhub Store"}! I just placed order ${order.id} for ${formatNaira(order.total)}.\nName: ${order.customer.name}\nPayment method: ${order.paymentMethod}\nDelivery: ${order.customer.address}, ${order.customer.city}\nPlease confirm my order and delivery timing.`;
 
   return (
     <div className="edge py-14 sm:py-20 max-w-[900px]">

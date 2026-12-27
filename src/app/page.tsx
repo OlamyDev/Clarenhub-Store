@@ -62,7 +62,7 @@ export default function HomePage() {
             <div className="media relative aspect-[4/5] sm:aspect-[5/6] lg:aspect-[4/5]">
               <Image
                 src="/images/hero-editorial.jpg"
-                alt="Luxe Avenue collection styled in Lagos"
+                alt="Clarenhub Store collection styled in Lagos"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 48vw"
@@ -161,7 +161,7 @@ export default function HomePage() {
           <div className="track">
             {[...stripImages, ...stripImages].map((src, i) => (
               <figure key={src + i}>
-                <Image src={src} alt="Luxe Avenue piece" fill sizes="(max-width: 640px) 190px, 270px" className="object-cover" />
+                <Image src={src} alt="Clarenhub Store piece" fill sizes="(max-width: 640px) 190px, 270px" className="object-cover" />
               </figure>
             ))}
           </div>
@@ -175,16 +175,16 @@ export default function HomePage() {
           <Reveal>
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
               <div className="media relative aspect-[3/4]">
-                <Image src="/images/lookbook-2.jpg" alt="Luxe Avenue editorial look" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
+                <Image src="/images/lookbook-2.jpg" alt="Clarenhub Store editorial look" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
               </div>
               <div className="media relative mt-10 aspect-[3/4] sm:mt-16">
-                <Image src="/images/lookbook-3.jpg" alt="Luxe Avenue editorial look" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
+                <Image src="/images/lookbook-3.jpg" alt="Clarenhub Store editorial look" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
               </div>
             </div>
           </Reveal>
 
           <Reveal delay={100}>
-            <p className="kicker">Why Luxe Avenue</p>
+            <p className="kicker">Why Clarenhub Store</p>
             <h2 className="heading-md max-w-[14ch]">A store built for how Nigeria actually shops.</h2>
             <p className="lead mt-6">
               Real stock, clear Naira prices, Paystack and transfer options, and a WhatsApp line answered by people who know the fit. No &ldquo;DM for price&rdquo;, no guessing.

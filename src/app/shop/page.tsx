@@ -229,7 +229,7 @@ function ShopContent() {
         <p className="lead">
           {activeCategory
             ? activeCategory.description
-            : "Every piece in the Luxe Avenue edit — fashion, activewear, skincare, bags, jewellery and home essentials. Clear Naira prices, nationwide delivery."}
+            : "Every piece in the Clarenhub Store edit — fashion, activewear, skincare, bags, jewellery and home essentials. Clear Naira prices, nationwide delivery."}
         </p>
       </div>
 

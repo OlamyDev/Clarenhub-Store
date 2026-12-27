@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { initialProducts } from "@/data/products";
 import { formatNaira } from "@/lib/format";
 import { ProductDetail } from "@/components/ProductDetail";
@@ -41,7 +41,7 @@ export default async function ProductPage({
         name: product.name,
         image: product.images,
         description: product.description,
-        brand: { "@type": "Brand", name: "Luxe Avenue" },
+        brand: { "@type": "Brand", name: "Clarenhub Store" },
         offers: {
           "@type": "Offer",
           priceCurrency: "NGN",

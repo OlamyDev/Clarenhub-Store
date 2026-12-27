@@ -238,7 +238,7 @@ export function AdminDashboard() {
       category: form.category,
       price,
       compareAtPrice: form.compareAtPrice ? Number(form.compareAtPrice) : undefined,
-      description: form.description.trim() || "A curated Luxe Avenue essential.",
+      description: form.description.trim() || "A curated Clarenhub Store essential.",
       details: editing?.details ?? ["Quality-checked in Lagos", "Nationwide delivery available"],
       images: [form.image, ...(editing?.images.slice(1) ?? [form.image])],
       colors: editing?.colors ?? [{ name: "Signature", hex: "#C6A267" }],
@@ -729,7 +729,7 @@ export function AdminDashboard() {
                   <div className="rounded-[6px] border border-[var(--border)] bg-[var(--paper)] p-6">
                     <h3 className="text-[22px] font-bold tracking-[-0.035em]">Reset demo data</h3>
                     <p className="mt-2 text-[14px] text-[var(--muted)]">
-                      Restore the original Luxe Avenue products, orders, branding and empty cart.
+                      Restore the original Clarenhub Store products, orders, branding and empty cart.
                     </p>
                     <button type="button" onClick={resetDemoData} className="btn btn-outline mt-5">
                       <RotateCcw className="h-4 w-4" /> Reset everything

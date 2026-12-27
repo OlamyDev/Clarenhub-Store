@@ -4,7 +4,7 @@ import { AdminDashboard } from "@/components/admin/AdminDashboard";
 export const metadata: Metadata = {
   title: "Business Dashboard",
   description:
-    "Luxe Avenue store management concept — products, orders, inventory, customers and white-label brand settings.",
+    "Clarenhub Store store management concept — products, orders, inventory, customers and white-label brand settings.",
   robots: { index: false, follow: false },
 };
 

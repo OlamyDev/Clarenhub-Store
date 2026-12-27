@@ -1,6 +1,6 @@
-# Luxe Avenue — ClarenHub E-Commerce Website Template
+# Clarenhub Store — ClarenHub E-Commerce Website Template
 
-A modern, responsive Next.js storefront built by **ClarenHub** to pitch website development to Nigerian Instagram vendors. It ships with realistic Nigerian fashion & lifestyle demo content ("Luxe Avenue"), Naira pricing, WhatsApp ordering, Lagos/nationwide delivery zones, Paystack & Flutterwave placeholders, and a working owner dashboard.
+A modern, responsive Next.js storefront built by **ClarenHub** to pitch website development to Nigerian Instagram vendors. It ships with realistic Nigerian fashion & lifestyle demo content ("Clarenhub Store"), Naira pricing, WhatsApp ordering, Lagos/nationwide delivery zones, Paystack & Flutterwave placeholders, and a working owner dashboard.
 
 ## Run locally
 

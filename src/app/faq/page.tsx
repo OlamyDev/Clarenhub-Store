@@ -7,7 +7,7 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
-    "Answers about Lagos and nationwide delivery, Paystack & Flutterwave payments, WhatsApp ordering, sizing and returns at Luxe Avenue.",
+    "Answers about Lagos and nationwide delivery, Paystack & Flutterwave payments, WhatsApp ordering, sizing and returns at Clarenhub Store.",
 };
 
 export default function FaqPage() {

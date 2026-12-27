@@ -46,7 +46,7 @@ export function PromoCodeBanner() {
           </div>
         </div>
         <div className="media relative hidden h-[260px] w-[200px] lg:block">
-          <img src="/images/lookbook-3.jpg" alt="Luxe Avenue styled look" loading="lazy" />
+          <img src="/images/lookbook-3.jpg" alt="Clarenhub Store styled look" loading="lazy" />
         </div>
       </div>
     </section>

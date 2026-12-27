@@ -25,7 +25,7 @@ export type BrandPalette = {
 
 export const storeConfig = {
   // Brand identity
-  name: "Luxe Avenue",
+  name: "Clarenhub Store",
   monogram: "LA",
   tagline: "Modern Nigerian fashion & lifestyle",
   established: "2021",
@@ -51,7 +51,7 @@ export const storeConfig = {
     payOnDeliveryEnabled: true,
     bankDetails: {
       bank: "Access Bank",
-      accountName: "Luxe Avenue Limited",
+      accountName: "Clarenhub Store",
       accountNumber: "0123456789",
     },
   },

@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "The story behind Luxe Avenue — a Lagos fashion and lifestyle store built for the way Nigeria shops, with same-day delivery and WhatsApp concierge service.",
+    "The story behind Clarenhub Store — a Lagos fashion and lifestyle store built for the way Nigeria shops, with same-day delivery and WhatsApp concierge service.",
 };
 
 export default function AboutPage() {
@@ -30,7 +30,7 @@ export default function AboutPage() {
       </section>
 
       <section className="edge relative min-h-[420px] overflow-hidden rounded-[6px] sm:min-h-[560px]">
-        <Image src="/images/store-interior.jpg" alt="Luxe Avenue studio in Lagos" fill priority sizes="100vw" className="object-cover" />
+        <Image src="/images/store-interior.jpg" alt="Clarenhub Store studio in Lagos" fill priority sizes="100vw" className="object-cover" />
       </section>
 
       <section className="band edge">
@@ -52,7 +52,7 @@ export default function AboutPage() {
 
       <section className="band edge paper">
         <p className="kicker">How we work</p>
-        <h2 className="heading-md">The Luxe Avenue standard.</h2>
+        <h2 className="heading-md">The Clarenhub Store standard.</h2>
         <div className="mt-12 grid gap-8 border-t border-[var(--ink)] sm:grid-cols-2 lg:grid-cols-4">
           {[
             { title: "Curated, not crowded", text: "We choose quality over quantity — pieces that flatter, last and work hard in your wardrobe." },
@@ -73,10 +73,10 @@ export default function AboutPage() {
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
             <div className="media relative aspect-[3/4]">
-              <Image src="/images/lookbook-4.jpg" alt="Luxe Avenue styled look" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
+              <Image src="/images/lookbook-4.jpg" alt="Clarenhub Store styled look" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
             </div>
             <div className="media relative mt-10 aspect-[3/4] sm:mt-16">
-              <Image src="/images/lookbook-5.jpg" alt="Luxe Avenue curated pieces" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
+              <Image src="/images/lookbook-5.jpg" alt="Clarenhub Store curated pieces" fill sizes="(max-width: 1024px) 45vw, 22vw" className="object-cover" />
             </div>
           </div>
           <div>
