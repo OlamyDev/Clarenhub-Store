@@ -1,7 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { initialProducts } from "@/data/products";
 import { formatNaira } from "@/lib/format";
 import { ProductDetail } from "@/components/ProductDetail";
+
+export function generateStaticParams() {
+  return initialProducts.map((p) => ({ slug: p.slug }));
+}
 
 export function generateMetadata({
   params,

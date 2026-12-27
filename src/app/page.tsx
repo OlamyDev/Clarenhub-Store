@@ -185,7 +185,7 @@ export default function HomePage() {
 
           <Reveal delay={100}>
             <p className="kicker">Why Luxe Avenue</p>
-            <h2 className="heading-lg">A store built for how Nigeria actually shops.</h2>
+            <h2 className="heading-md max-w-[14ch]">A store built for how Nigeria actually shops.</h2>
             <p className="lead mt-6">
               Real stock, clear Naira prices, Paystack and transfer options, and a WhatsApp line answered by people who know the fit. No &ldquo;DM for price&rdquo;, no guessing.
             </p>
